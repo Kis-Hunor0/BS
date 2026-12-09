@@ -1,4 +1,9 @@
 #include <Button_I.h>
+
+uint32_t last_change;
+uint8_t button_state1;
+uint8_t button_state2;
+uint8_t stable_state;
 /*
   void Button_Toggle_Manager()
   {
@@ -18,7 +23,7 @@
 
 */
 
-void Button_Init()
+void Button_Init(void)
 {
     button_state1 = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_13);
     button_state2 = button_state1;

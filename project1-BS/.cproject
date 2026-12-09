@@ -78,6 +78,7 @@
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
 						<entry flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Software/Button_logic"/>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Software/Led_logic"/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>

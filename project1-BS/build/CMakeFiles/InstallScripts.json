@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/BS/project1-BS/build/cmake_install.cmake",
+		"C:/BS/project1-BS/build/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

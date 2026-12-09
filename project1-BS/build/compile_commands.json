@@ -1,0 +1,146 @@
+[
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Core\\Src\\main.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\main.c",
+  "file": "C:/BS/project1-BS/Core/Src/main.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Core/Src/main.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Core\\Src\\stm32f0xx_it.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\stm32f0xx_it.c",
+  "file": "C:/BS/project1-BS/Core/Src/stm32f0xx_it.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Core/Src/stm32f0xx_it.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Core\\Src\\stm32f0xx_hal_msp.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\stm32f0xx_hal_msp.c",
+  "file": "C:/BS/project1-BS/Core/Src/stm32f0xx_hal_msp.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Core/Src/stm32f0xx_hal_msp.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Core\\Src\\sysmem.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\sysmem.c",
+  "file": "C:/BS/project1-BS/Core/Src/sysmem.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Core/Src/sysmem.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Core\\Src\\syscalls.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\syscalls.c",
+  "file": "C:/BS/project1-BS/Core/Src/syscalls.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Core/Src/syscalls.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\project1-BS.dir\\startup_stm32f091xc.s.obj -c C:\\BS\\project1-BS\\startup_stm32f091xc.s",
+  "file": "C:/BS/project1-BS/startup_stm32f091xc.s",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/startup_stm32f091xc.s.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Software\\Button_logic\\Button.c.obj -c C:\\BS\\project1-BS\\Software\\Button_logic\\Button.c",
+  "file": "C:/BS/project1-BS/Software/Button_logic/Button.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Software/Button_logic/Button.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/Software/Button_logic -IC:/BS/project1-BS/Software/Led_logic -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\project1-BS.dir\\Software\\Led_logic\\Led.c.obj -c C:\\BS\\project1-BS\\Software\\Led_logic\\Led.c",
+  "file": "C:/BS/project1-BS/Software/Led_logic/Led.c",
+  "output": "C:/BS/project1-BS/build/CMakeFiles/project1-BS.dir/Software/Led_logic/Led.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32f0xx.c.obj -c C:\\BS\\project1-BS\\Core\\Src\\system_stm32f0xx.c",
+  "file": "C:/BS/project1-BS/Core/Src/system_stm32f0xx.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f0xx.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_uart.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_uart.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_uart_ex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_uart_ex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_rcc.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_rcc.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_rcc_ex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_rcc_ex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_i2c.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_i2c.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_i2c_ex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_i2c_ex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_gpio.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_gpio.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_dma.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_dma.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_cortex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_cortex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_pwr.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_pwr.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_pwr_ex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_pwr_ex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_flash.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_flash.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_flash_ex.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_flash_ex.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "C:/BS/project1-BS/build",
+  "command": "C:\\ST\\STM32CubeIDE_2.2.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F091xC -DUSE_HAL_DRIVER -IC:/BS/project1-BS/cmake/stm32cubemx/../../Core/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F0xx/Include -IC:/BS/project1-BS/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_exti.c.obj -c C:\\BS\\project1-BS\\Drivers\\STM32F0xx_HAL_Driver\\Src\\stm32f0xx_hal_exti.c",
+  "file": "C:/BS/project1-BS/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c",
+  "output": "C:/BS/project1-BS/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj"
+}
+]
