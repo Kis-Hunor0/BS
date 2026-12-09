@@ -1,2 +1,4 @@
-C:/BS/project1-BS/Software/Button_logic/Button.c:26:6:Button_Init	8	static
-C:/BS/project1-BS/Software/Button_logic/Button.c:34:9:Button_Toggle_Manager	8	static
+C:/BS/project1-BS/Software/Button_logic/Button.c:29:6:Button_SetLedQueue	16	static
+C:/BS/project1-BS/Software/Button_logic/Button.c:34:6:Button_Init	8	static
+C:/BS/project1-BS/Software/Button_logic/Button.c:42:9:Button_Toggle_Manager	8	static
+C:/BS/project1-BS/Software/Button_logic/Button.c:66:6:Button_Task	24	static

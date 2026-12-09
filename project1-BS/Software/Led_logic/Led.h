@@ -4,5 +4,6 @@
 void Led_Init(void);
 void Led_Blink();
 void Led_Manager();
+void Led_Task(void *argument);
 
 #endif
